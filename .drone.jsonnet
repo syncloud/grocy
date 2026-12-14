@@ -2,7 +2,7 @@ local name = 'grocy';
 local version = '4.7.1';
 local php = '8.5.13-fpm-bookworm';
 local nginx = '1.30.7';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local golang = '1.25';
 local debian = 'bookworm-slim';
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
@@ -10,8 +10,8 @@ local snapd_hold = "mkdir -p /etc/systemd/system/snapd.service.d && printf '[Ser
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
 local python = '3.12-slim-bookworm';
-local distro_default = 'buster';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local build(arch, test_ui) = [{
   kind: 'pipeline',
